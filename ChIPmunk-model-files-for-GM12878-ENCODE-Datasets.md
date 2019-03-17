@@ -1,6 +1,4 @@
-ChIPmunk model parameters learned on GM12878 datasets from ENCODE are posted below. Links give json files that can be used as input to `chipmunk simreads`.
-
-Accessions give ENCODE identifiers for the BAM and BED files used for learning. Files names `*.paired.json` were analyzed using pair information (`--paired`). Other files were treated as single end using `-c --thres 100`. A few files were analyzed both in single and paired end mode.
+ChIPmunk model parameters learned on GM12878 datasets from ENCODE. Links give json files that can be used as input to chipmunk simreads. Accessions give ENCODE identifiers for the BAM and BED files used for learning. Files named `*.paired.json` were analyzed using pair information (`--paired`). Other files were treated as single end using `-c 7 --thres 100` transcription factors and `-c 7 --thres 5` for histone modifications. Several datasets were analyzed both in single and paired end mode.
 
 | CellType|Factor|ModelFile |Model-k|Model-theta|Model-frac|Model-spot|Model-pcr| ENCODE_BAM|ENCODE_BED|
 |---------|------|----------|----------|-------|----------|---------|---------|-----------|----------|
