@@ -1,1 +1,1 @@
-Welcome to the ChIPmunk wiki!
+Welcome to the Tulip wiki!
