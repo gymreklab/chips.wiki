@@ -1,4 +1,4 @@
-ChIPmunk model parameters learned on GM12878 datasets from ENCODE. Links give json files that can be used as input to chipmunk simreads. 
+Tulip model parameters learned on GM12878 datasets from ENCODE. Links give json files that can be used as input to chipmunk simreads. 
 
 | CellType|Factor|ModelFile |Model-k|Model-theta|Model-frac|Model-spot|Model-pcr| ENCODE_BAM|ENCODE_BED|
 |---------|------|----------|----------|-------|----------|---------|---------|-----------|----------|
