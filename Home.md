@@ -1,1 +1,1 @@
-Welcome to the Tulip wiki!
+Welcome to the Chips wiki!
